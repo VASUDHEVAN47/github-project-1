@@ -20,6 +20,6 @@ A simple Python program that prints Hello World and displays my name.
 - Build beginner-friendly projects
 - Explore Artificial Intelligence and Machine Learning
 
-Thank You for visiting my repository!
+
 
 Thank you for visiting my repository!
